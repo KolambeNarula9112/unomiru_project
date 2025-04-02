@@ -1,0 +1,34 @@
+flutter_native_splash:
+  # This package generates native code to customize Flutter's default white native splash screen
+  # with background color and splash image.
+
+  # Customize the parameters below, and run the following command in the terminal:
+  # 1. dart run flutter_native_splash:create
+  # 2. dart run flutter_native_splash:remove
+
+  color: "#ffffff"
+  image: assets/system/above-12-splash-icon.png
+  color_dark: "#ffffff"
+  image_dark: assets/system/above-12-splash-icon.png
+
+  # From Android 12 onwards, the splash screen is handled differently than in previous versions.
+  # Please visit https://developer.android.com/guide/topics/ui/splash-screen
+  # Following are specific parameters for Android 12+.
+
+  android_12:
+    # The image parameter sets the splash screen icon image.  If this parameter is not specified,
+    # the app's launcher icon will be used instead.
+    # Please note that the splash screen will be clipped to a circle on the center of the screen.
+    # App icon with an icon background: This should be 960×960 pixels, and fit within a circle
+    # 640 pixels in diameter.
+    # App icon without an icon background: This should be 1152×1152 pixels, and fit within a circle
+    # 768 pixels in diameter.
+    image: assets/system/above-12-splash-icon.png
+    color: "#ffffff"
+    icon_background_color: "#ffffff"
+
+    image_dark: assets/system/above-12-splash-icon.png
+    color_dark: "#ffffff"
+    icon_background_color_dark: "#ffffff"
+
+  android: true

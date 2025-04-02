@@ -1,0 +1,8 @@
+# flutter pub get
+# flutter pub run flutter_launcher_icons
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/system/app-launcher-icon.png" # Image has here 1024x1024
+  min_sdk_android: 19 # android min sdk min:16, default 21
